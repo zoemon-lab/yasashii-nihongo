@@ -1,0 +1,27 @@
+{
+  "name": "ヤサシイニホンゴ｜やさしい日本語への言いかえ",
+  "short_name": "ヤサシイニホンゴ",
+  "description": "日本語を勉強中の子どもや保護者に向けて、学校のお便りや指示を「やさしい日本語」に直すのを手伝います。学校でよく使う言葉の言いかえ、長い文・敬語・受け身・カタカナ語・あいまいな言い方のお知らせ、ふりがな、英語と中国語の言葉の表つき。文章は端末",
+  "id": "/yasashii-nihongo/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0284c7",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
